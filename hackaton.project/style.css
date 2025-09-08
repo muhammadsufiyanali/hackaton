@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    /* margin: 10px; */
+    padding: 20px;
+}
+.btn{
+    width: 70px;
+    height: 30px;
+    background-color: #7C4EE4;
+    color: white;
+    border: solid #7C4EE4;
+    border-radius: 5px;
+}
+.link{
+    padding: 10px;
+    text-decoration: none;
+    text-transform: none;
+    color: black;
+}
+.link1{
+     padding: 10px;
+    text-decoration: none;
+    text-transform: none;
+    color: #7C4EE4;
+
+}
+.parent{
+    background-color: #7C4EE4;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+.heading{
+    color: white;
+    font-size: xx-large;
+}
+.nasted{
+    color: white;
+    font-size: small;
+    padding-top: 10px;
+    padding-bottom: 20px;
+}
+.nasted1{
+    color: white;
+    font-size: medium;
+    padding-bottom: 40px;
+}
+.btn1{
+   width: 100px;
+   height: 30px; 
+}
+.img{
+    width: 270px;
+    height: 290px;
+}
+.leftcontainer{
+    padding-left: 30px;
+}
+.rightcontainer{
+    padding-right: 30px;
+}
+.container1{
+    width: 50;
+    height: 50;
+}
+.img2{
+    width: 700px;
+    height: 400px;
+    margin: 50px;
+    padding-left: 20px;
+
+}
+.btn2{
+    width: 70px;
+    height: 30px;
+    padding:20px
+}
+.text1{
+    padding: 5px;
+}
+.text{
+    font-size: 10px;
+    font-weight: 5px;
+    padding: 10px;
+}
+.container1{
+    border: solid 2px white ;
+    border-radius: 5px;
+    width: 500px;
+    background-color: white;
+    position: absolute;
+    top: 818px;
+    left: 267px;
+    /* padding: 30px; */
+}
+.maen{
+    position: relative;
+}
+.btn3{
+    width: 70px;
+    height: 30px;
+    background-color: #7C4EE4;
+    color: white;
+    border: solid #7C4EE4;
+    border-radius: 5px;
+}
+.nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px;
+    padding-top: 80px;
+}
